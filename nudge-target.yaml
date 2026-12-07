@@ -1,0 +1,3 @@
+# Nudge-migration simulation target. Renovate rewrites the digest below on each
+# successful build of nudge-sim-b in rhtap-integration-tenant.
+image: quay.io/redhat-user-workloads/rhtap-integration-tenant/nudge-sim-b@sha256:0000000000000000000000000000000000000000000000000000000000000000
